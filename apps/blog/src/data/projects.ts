@@ -54,6 +54,7 @@ export const projects: Project[] = [
 	{
 		name: 'Idler',
 		description: 'An idle harbour game in Rust and wgpu, with a Mac screensaver.',
+		url: 'https://idler.absharworks.com/',
 		pop: { kind: 'icon', src: '/projects/idler.png' },
 	},
 	{
